@@ -6,7 +6,7 @@
 
 **Semua servermu, satu terminal — Web & Native Desktop.**
 
-> ℹ️ **Fork & Credits**: Di-fork dari [Djie Shell](https://github.com/masadjie/djie-shell) oleh Adjie Kurniawan (lisensi MIT). Di-rebrand dan diperluas dengan **Web Client (apps/web)** oleh [Busyra Tech](https://busyratech.web.id).
+> ℹ️ **Fork & Credits**: Di-fork dari [Djie Shell](https://github.com/masadjie/djie-shell) oleh Adjie Kurniawan (lisensi MIT). Di-rebrand dan diperluas dengan **Web Client (apps/web)** oleh [Busyra Tech](https://a3ntech.id).
 
 SSH client native untuk **macOS**, **Windows**, dan **Linux (beta)** — dashboard semua server, terminal, SFTP, Docker, database ala phpMyAdmin, server lokal, berbagi host ke tim, SSH key, port forwarding, dan proxy dalam satu app.<br />
 Data terenkripsi end-to-end dan tersinkron lewat Google Drive milikmu sendiri. Tersedia dalam **bahasa Indonesia & English**.<br />
